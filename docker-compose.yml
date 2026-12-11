@@ -99,7 +99,7 @@ services:
 
   # Optional: PostgreSQL Admin UI
   pgadmin:
-    image: dpage/pgadmin4:latest@sha256:cefc4cc6b7d9d71a9e81e76fb9d7e14038ab5661b539a190eea1b63fa612589a
+    image: dpage/pgadmin4:latest@sha256:be5b963a2c81bef2aef121e88d0258842b9594f096d83eb95ab6b11f071e1077
     container_name: secretly-pgadmin
     restart: unless-stopped
     environment:
